@@ -113,7 +113,7 @@
             <dependency>
                 <groupId>org.glassfish.jaxb</groupId>
                 <artifactId>jaxb-runtime</artifactId>
-                <version>4.0.9</version>
+                <version>4.0.10</version>
             </dependency>
             <dependency>
                 <groupId>jakarta.xml.bind</groupId>
@@ -180,7 +180,7 @@
                 <plugin>
                     <groupId>org.graalvm.buildtools</groupId>
                     <artifactId>native-maven-plugin</artifactId>
-                    <version>1.1.20</version>
+                    <version>1.1.21</version>
                     <extensions>true</extensions>
                 </plugin>
             </plugins>
